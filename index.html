@@ -2,64 +2,412 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1">
-    <title>Software Engineering Exam Test</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #eef2f6;
-            padding: 30px;
-        }
-        main {
-            max-width: 700px;
-            margin: auto;
-            padding: 30px;
-            background: white;
-            border-radius: 12px;
-        }
-        h1 { color: #19354e; }
-        label {
-            display: block;
-            padding: 12px 0;
-        }
-        button {
-            background: #19354e;
-            color: white;
-            padding: 14px 24px;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software Engineering Examination 2027</title>
+
+<style>
+    * { box-sizing: border-box; }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #edf2f7;
+        color: #243447;
+        margin: 0;
+        padding: 30px 15px;
+        line-height: 1.6;
+    }
+
+    main {
+        max-width: 950px;
+        margin: auto;
+        background: white;
+        padding: 35px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px #00000012;
+    }
+
+    header {
+        background: #173650;
+        color: white;
+        padding: 30px;
+        border-radius: 10px;
+        margin-bottom: 25px;
+    }
+
+    h1 { margin: 0; font-size: 28px; }
+
+    h2 {
+        background: #e5edf5;
+        padding: 12px 18px;
+        border-left: 5px solid #173650;
+        margin-top: 35px;
+    }
+
+    .details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .question {
+        border: 1px solid #d7dfe7;
+        border-radius: 8px;
+        padding: 22px;
+        margin-bottom: 20px;
+    }
+
+    .marks {
+        float: right;
+        color: #526779;
+        font-size: 14px;
+    }
+
+    .instructions {
+        background: #fff8e5;
+        border-left: 4px solid #dfa62d;
+        padding: 15px 20px;
+        margin: 25px 0;
+    }
+
+    input[type="text"], textarea {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #b7c5d3;
+        border-radius: 6px;
+        font-size: 16px;
+        margin-top: 8px;
+    }
+
+    textarea {
+        resize: vertical;
+        min-height: 110px;
+    }
+
+    textarea.code {
+        background: #182635;
+        color: #b7e0ff;
+        font-family: Menlo, Consolas, monospace;
+        font-size: 15px;
+        line-height: 1.7;
+        min-height: 250px;
+        tab-size: 4;
+    }
+
+    textarea.output {
+        font-family: Menlo, Consolas, monospace;
+        background: #f1f5f9;
+        min-height: 90px;
+    }
+
+    .option {
+        display: block;
+        padding: 10px;
+        margin: 6px 0;
+        background: #f6f8fb;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    input[type="radio"] {
+        margin-right: 10px;
+    }
+
+    pre {
+        background: #182635;
+        color: #b7e0ff;
+        padding: 18px;
+        border-radius: 8px;
+        font-size: 15px;
+        overflow: auto;
+    }
+
+    button {
+        width: 100%;
+        padding: 18px;
+        background: #19734f;
+        color: white;
+        font-size: 18px;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    button:hover { background: #125c3e; }
+
+    footer {
+        text-align: center;
+        color: #718096;
+        margin-top: 25px;
+        font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+        .details { grid-template-columns: 1fr; }
+        main { padding: 18px; }
+    }
+</style>
 </head>
+
 <body>
 <main>
-    <h1>Software Engineering 2027</h1>
-    <p>SEB Examination Test</p>
-    <hr>
 
-    <form method="POST"
-          action="https://script.google.com/macros/s/AKfycby_qVF83z0JMSfaYgx97uK0qtDSI19p-Xj3xvuNcUyoVZP-1lFglcd5k51tEGquvKCk/exec">
+<header>
+    <div>YEAR 11 • 2027</div>
+    <h1>Software Engineering Examination</h1>
+    <p>Python Fundamentals</p>
+    <strong>20 minutes | 20 marks</strong>
+</header>
 
-        <h3>Question 1</h3>
-        <p>Which is a Python programming keyword?</p>
+<form method="POST"
+      action="YOUR_APPS_SCRIPT_WEB_APP_URL"
+      onsubmit="return confirm('Submit your examination? Check all answers before continuing.');">
+
+    <div class="details">
 
         <label>
-            <input type="radio" name="answer"
-                   value="A" required>
-            repeat
+            Student Full Name
+            <input type="text" name="studentName"
+                   maxlength="120" required>
         </label>
 
         <label>
-            <input type="radio" name="answer"
-                   value="B" required>
-            while
+            Student ID
+            <input type="text" name="studentID"
+                   maxlength="40" required>
         </label>
 
-        <button type="submit">Submit Exam</button>
-    </form>
+    </div>
+
+    <div class="instructions">
+        <strong>Examination Instructions</strong>
+        <ul>
+            <li>Answer all eight questions.</li>
+            <li>Select one answer for each multiple-choice question.</li>
+            <li>Use appropriate Python syntax and indentation.</li>
+            <li>Predict program outputs without executing the code.</li>
+            <li>Review your answers before submitting.</li>
+        </ul>
+    </div>
+
+    <h2>Section A — Multiple Choice (4 marks)</h2>
+
+    <div class="question">
+        <span class="marks">1 mark</span>
+        <strong>Question 1</strong>
+
+        <p>What data type does Python's input() function return?</p>
+
+        <label class="option">
+            <input type="radio" name="q1" value="A"> A. Integer
+        </label>
+        <label class="option">
+            <input type="radio" name="q1" value="B"> B. String
+        </label>
+        <label class="option">
+            <input type="radio" name="q1" value="C"> C. Float
+        </label>
+        <label class="option">
+            <input type="radio" name="q1" value="D"> D. Boolean
+        </label>
+    </div>
+
+    <div class="question">
+        <span class="marks">1 mark</span>
+        <strong>Question 2</strong>
+
+        <p>Which operator checks whether two values are equal?</p>
+
+        <label class="option">
+            <input type="radio" name="q2" value="A"> A. =
+        </label>
+        <label class="option">
+            <input type="radio" name="q2" value="B"> B. !=
+        </label>
+        <label class="option">
+            <input type="radio" name="q2" value="C"> C. ==
+        </label>
+        <label class="option">
+            <input type="radio" name="q2" value="D"> D. &gt;=
+        </label>
+    </div>
+
+    <div class="question">
+        <span class="marks">1 mark</span>
+        <strong>Question 3</strong>
+
+        <p>Which statement is used to make a decision in Python?</p>
+
+        <label class="option">
+            <input type="radio" name="q3" value="A"> A. print
+        </label>
+        <label class="option">
+            <input type="radio" name="q3" value="B"> B. import
+        </label>
+        <label class="option">
+            <input type="radio" name="q3" value="C"> C. input
+        </label>
+        <label class="option">
+            <input type="radio" name="q3" value="D"> D. if
+        </label>
+    </div>
+
+    <div class="question">
+        <span class="marks">1 mark</span>
+        <strong>Question 4</strong>
+
+        <p>What is the result of the following expression?</p>
+
+        <pre>17 % 5</pre>
+
+        <label class="option">
+            <input type="radio" name="q4" value="A"> A. 2
+        </label>
+        <label class="option">
+            <input type="radio" name="q4" value="B"> B. 3
+        </label>
+        <label class="option">
+            <input type="radio" name="q4" value="C"> C. 5
+        </label>
+        <label class="option">
+            <input type="radio" name="q4" value="D"> D. 12
+        </label>
+    </div>
+
+    <h2>Section B — Short Answers (6 marks)</h2>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Question 5</strong>
+
+        <p>Explain the difference between a syntax error
+        and a logic error. Provide one example of either error.</p>
+
+        <textarea name="q5" rows="5"
+                  maxlength="8000"
+                  placeholder="Type your answer here..."></textarea>
+    </div>
+
+    <div class="question">
+        <span class="marks">3 marks</span>
+        <strong>Question 6</strong>
+
+        <p>Explain the purpose of input, processing and output
+        in a computer program.</p>
+
+        <textarea name="q6" rows="5"
+                  maxlength="8000"
+                  placeholder="Type your answer here..."></textarea>
+    </div>
+
+    <h2>Section C — Python Programming (10 marks)</h2>
+
+    <div class="question">
+        <span class="marks">4 marks</span>
+        <strong>Question 7 — Predict the Output</strong>
+
+        <p>Study the following Python program:</p>
+
+<pre>a = int(input())
+b = int(input())
+
+total = a + b
+
+print(total)
+print(a * b)
+
+if total >= 10:
+    print("High")
+else:
+    print("Low")</pre>
+
+        <strong>Sample Input</strong>
+
+<pre>4
+3</pre>
+
+        <p>Write the exact output produced by the program.</p>
+
+        <textarea class="output" name="q7"
+                  rows="5" maxlength="4000"
+                  spellcheck="false"
+                  placeholder="Enter the program output..."></textarea>
+    </div>
+
+    <div class="question">
+        <span class="marks">6 marks</span>
+        <strong>Question 8 — Write a Python Program</strong>
+
+        <p>Write a Python program that:</p>
+
+        <ol>
+            <li>Accepts two integer assessment marks using input().</li>
+            <li>Calculates their total.</li>
+            <li>Displays the total.</li>
+            <li>Displays "Pass" if the total is 50 or above.</li>
+            <li>Otherwise displays "Fail".</li>
+        </ol>
+
+        <strong>Sample Input</strong>
+
+<pre>18
+35</pre>
+
+        <p><strong>Part A — Python Code (5 marks)</strong></p>
+
+        <textarea class="code"
+                  name="q8code"
+                  id="pythonCode"
+                  maxlength="12000"
+                  spellcheck="false"
+                  autocorrect="off"
+                  autocapitalize="off"
+                  placeholder="# Write your Python code here"></textarea>
+
+        <p><strong>Part B — Expected Output (1 mark)</strong></p>
+
+        <textarea class="output"
+                  name="q8output"
+                  maxlength="4000"
+                  spellcheck="false"
+                  placeholder="Enter your expected output..."></textarea>
+
+        <small>Note: Python code is written but not executed.</small>
+    </div>
+
+    <button type="submit">Submit Examination</button>
+
+</form>
+
+<footer>
+    Software Engineering | 2027 Assessment System
+</footer>
+
 </main>
+
+<script>
+    // Allow the Tab key to insert four spaces in Python code.
+    const editor = document.getElementById("pythonCode");
+
+    editor.addEventListener("keydown", function(e) {
+        if (e.key === "Tab" && !e.shiftKey) {
+            e.preventDefault();
+
+            const start = this.selectionStart;
+            const end = this.selectionEnd;
+
+            this.value =
+                this.value.substring(0, start) +
+                "    " +
+                this.value.substring(end);
+
+            this.selectionStart =
+            this.selectionEnd = start + 4;
+        }
+    });
+</script>
+
 </body>
 </html>
